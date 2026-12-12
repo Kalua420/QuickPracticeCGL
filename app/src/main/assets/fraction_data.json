@@ -1,0 +1,162 @@
+[
+  {
+    "numerator": 1,
+    "denominator": 1,
+    "decimal": "1.0",
+    "percent": "100%",
+    "repeating": false,
+    "hint": "1/1 = 100%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 2,
+    "decimal": "0.5",
+    "percent": "50%",
+    "repeating": false,
+    "hint": "1/2 = 50%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 3,
+    "decimal": "0.33333...",
+    "percent": "33 1/3% (33.33%)",
+    "repeating": true,
+    "hint": "1/3 = 33 1/3% = 33.33%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 4,
+    "decimal": "0.25",
+    "percent": "25%",
+    "repeating": false,
+    "hint": "1/4 = 25%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 5,
+    "decimal": "0.2",
+    "percent": "20%",
+    "repeating": false,
+    "hint": "1/5 = 20%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 6,
+    "decimal": "0.16666...",
+    "percent": "16 2/3% (16.67%)",
+    "repeating": true,
+    "hint": "1/6 = 16 2/3% = 16.67% (half of 1/3)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 7,
+    "decimal": "0.14285...",
+    "percent": "14 2/7% (14.29%)",
+    "repeating": true,
+    "hint": "1/7 = 14 2/7% = 14.28% or 14.29% (cycle 142857)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 8,
+    "decimal": "0.125",
+    "percent": "12 1/2% (12.5%)",
+    "repeating": false,
+    "hint": "1/8 = 12 1/2% = 12.5% (half of 1/4)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 9,
+    "decimal": "0.11111...",
+    "percent": "11 1/9% (11.11%)",
+    "repeating": true,
+    "hint": "1/9 = 11 1/9% = 11.11% (repeating 1s)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 10,
+    "decimal": "0.1",
+    "percent": "10%",
+    "repeating": false,
+    "hint": "1/10 = 10%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 11,
+    "decimal": "0.09090...",
+    "percent": "9 1/11% (9.09%)",
+    "repeating": true,
+    "hint": "1/11 = 9 1/11% = 9.09% (09 cycle)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 12,
+    "decimal": "0.08333...",
+    "percent": "8 1/3% (8.33%)",
+    "repeating": true,
+    "hint": "1/12 = 8 1/3% = 8.33% (half of 1/6)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 13,
+    "decimal": "0.07692...",
+    "percent": "7 9/13% (7.69%)",
+    "repeating": true,
+    "hint": "1/13 = 7 9/13% = 7.69%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 14,
+    "decimal": "0.07142...",
+    "percent": "7 1/7% (7.14%)",
+    "repeating": true,
+    "hint": "1/14 = 7 1/7% = 7.14% (half of 1/7)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 15,
+    "decimal": "0.06666...",
+    "percent": "6 2/3% (6.67%)",
+    "repeating": true,
+    "hint": "1/15 = 6 2/3% = 6.67%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 16,
+    "decimal": "0.0625",
+    "percent": "6 1/4% (6.25%)",
+    "repeating": false,
+    "hint": "1/16 = 6 1/4% = 6.25% (half of 1/8)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 17,
+    "decimal": "0.05882...",
+    "percent": "5 15/17% (5.88%)",
+    "repeating": true,
+    "hint": "1/17 = 5 15/17% = 5.88%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 18,
+    "decimal": "0.05555...",
+    "percent": "5 5/9% (5.56%)",
+    "repeating": true,
+    "hint": "1/18 = 5 5/9% = 5.56% (half of 1/9)"
+  },
+  {
+    "numerator": 1,
+    "denominator": 19,
+    "decimal": "0.05263...",
+    "percent": "5 5/19% (5.26%)",
+    "repeating": true,
+    "hint": "1/19 = 5 5/19% = 5.26%"
+  },
+  {
+    "numerator": 1,
+    "denominator": 20,
+    "decimal": "0.05",
+    "percent": "5%",
+    "repeating": false,
+    "hint": "1/20 = 5%"
+  }
+]

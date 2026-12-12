@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#A5B4FC</color>
+    <color name="navy_dark">#E0E7FF</color>
+    <color name="navy_light">#A5B4FC</color>
+    <color name="amber">#5EEAD4</color>
+    <color name="amber_light">#123A37</color>
+    <color name="amber_dark">#99F6E4</color>
+
+    <color name="app_background">#101117</color>
+    <color name="surface_card">#191B24</color>
+    <color name="surface_elevated">#222532</color>
+    <color name="icon_background">#282B4A</color>
+    <color name="text_muted">#A7ACBB</color>
+    <color name="divider">#303340</color>
+    <color name="option_neutral">#191B24</color>
+
+    <color name="correct_green">#7BE0B3</color>
+    <color name="correct_bg">#153428</color>
+    <color name="wrong_red">#FF9BA7</color>
+    <color name="wrong_bg">#3D2028</color>
+
+    <color name="streak_start">#3730A3</color>
+    <color name="streak_end">#818CF8</color>
+
+    <color name="pill_blue_bg">#202C4D</color>
+    <color name="pill_green_bg">#17382D</color>
+    <color name="pill_yellow_bg">#3E3315</color>
+    <color name="pill_pink_bg">#42232C</color>
+    <color name="pill_purple_bg">#30244C</color>
+
+    <color name="table_row_1">#1E2947</color>
+    <color name="table_row_2">#143634</color>
+    <color name="table_row_3">#173524</color>
+    <color name="table_row_4">#273518</color>
+    <color name="table_row_5">#3B3014</color>
+    <color name="table_row_6">#3D2618</color>
+    <color name="table_row_7">#401F29</color>
+    <color name="table_row_8">#2E214A</color>
+    <color name="table_row_9">#22274B</color>
+    <color name="table_row_10">#163242</color>
+
+    <color name="table_row_alt">#202330</color>
+    <color name="exam_note_bg">#2D2514</color>
+    <color name="exam_note_border">#D97706</color>
+    <color name="exam_note_text">#FDE68A</color>
+</resources>

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "pyq-class5-science-number",
+    "title": "SSC PYQs: Science & Number (Class 5)",
+    "badge": "PYQ Set · Class 5",
+    "icon": "📝",
+    "keyConcept": "Real SSC CGL, CPO, CHSL, GD, MTS & Steno (2022–2025) Science and Number Analogy questions from Akash Sir's Class 5 sheet.",
+    "examNote": "Focus on Phase Changes (Evaporation vs Condensation), SI Units, Medical Specialists, Scientific Discoveries, and Cube/Multiplier number rules.",
+    "questions": [
+      {
+        "id": "c5_q01",
+        "examTag": "CPO 09/12/2025 (Shift-02)",
+        "question": "Evaporate : Vapour :: Condense : ?",
+        "answer": "Liquid",
+        "options": ["Liquid", "Solid", "Rain", "Gas"],
+        "explanation": "Evaporation converts liquid into vapour (gas); Condensation converts vapour back into liquid."
+      },
+      {
+        "id": "c5_q02",
+        "examTag": "CPO 09/12/2025 (Shift-02)",
+        "question": "Clock : Time :: Thermometer : ?",
+        "answer": "Temperature",
+        "options": ["Heat", "Mercury", "Temperature", "Pressure"],
+        "explanation": "A clock measures time; a thermometer measures temperature."
+      },
+      {
+        "id": "c5_q03",
+        "examTag": "CGL 12/09/2025 (Shift-01)",
+        "question": "Watt : Power :: Pascal : ?",
+        "answer": "Pressure",
+        "options": ["Energy", "Temperature", "Pressure", "Force"],
+        "explanation": "Watt is the SI unit of Power; Pascal is the SI unit of Pressure."
+      },
+      {
+        "id": "c5_q04",
+        "examTag": "CHSL 15/11/2025 (Shift-01)",
+        "question": "Ignition : ? :: Valve : Trumpet",
+        "answer": "Engine",
+        "options": ["Engine", "Television", "Microwave", "Bicycle"],
+        "explanation": "Valve is a key operating component of a trumpet; Ignition is a key system of an engine."
+      },
+      {
+        "id": "c5_q05",
+        "examTag": "CHSL 20/11/2025 (Shift-03)",
+        "question": "Eye : Vision :: Ear : ?",
+        "answer": "Hearing",
+        "options": ["Echo", "Hearing", "Drum", "Sound"],
+        "explanation": "Eye is the sense organ for Vision; Ear is the sense organ for Hearing."
+      },
+      {
+        "id": "c5_q06",
+        "examTag": "GD 24/02/2024 (Shift-03)",
+        "question": "Cardiologist : Heart :: Nephrologist : ?",
+        "answer": "Kidneys",
+        "options": ["Heart", "Kidneys", "Liver", "Lungs"],
+        "explanation": "A Cardiologist treats the Heart; a Nephrologist treats the Kidneys."
+      },
+      {
+        "id": "c5_q07",
+        "examTag": "SSC Steno 06/08/2025 (Shift-03)",
+        "question": "Fire : Heat :: Friction : ?",
+        "answer": "Heat",
+        "options": ["Motion", "Force", "Heat", "Energy"],
+        "explanation": "Cause & Effect: Fire produces Heat; Friction also produces Heat."
+      },
+      {
+        "id": "c5_q08",
+        "examTag": "CGL Pre 11/09/2024 (Shift-03)",
+        "question": "Calcium : Osteomalacia :: ? : ?",
+        "answer": "Iron : Anaemia",
+        "options": ["Vitamin A : Blindness", "Lungs : Tuberculosis", "Iron : Anaemia", "Heart : Cardiovascular"],
+        "explanation": "Deficiency of Calcium causes Osteomalacia; deficiency of Iron causes Anaemia."
+      },
+      {
+        "id": "c5_q09",
+        "examTag": "CGL Tier-I 07/12/2022 (Shift-02)",
+        "question": "Thermometer : Temperature :: ? : ?",
+        "answer": "Oximeter : Oxygen level of blood",
+        "options": ["Glucometer : Blood pressure", "Odometer : Car", "Oximeter : Oxygen level of blood", "Pedometer : Bone fracture"],
+        "explanation": "Thermometer measures Temperature; Pulse Oximeter measures Oxygen saturation level of blood."
+      },
+      {
+        "id": "c5_q10",
+        "examTag": "CGL Tier-I 07/12/2022 (Shift-04)",
+        "question": "Time : Second :: Electric Current : ?",
+        "answer": "Ampere",
+        "options": ["Ampere", "Kelvin", "Candela", "Mole"],
+        "explanation": "Second is the SI base unit of Time; Ampere is the SI base unit of Electric Current."
+      },
+      {
+        "id": "c5_q11",
+        "examTag": "CGL Tier-I 26/07/2023 (Shift-03)",
+        "question": "Energy : Joule :: ? : ?",
+        "answer": "Current : Ampere",
+        "options": ["Temperature : Hot", "Force : Watt", "Power : Horse", "Current : Ampere"],
+        "explanation": "Quantity : SI Unit — Energy is measured in Joule; Electric Current is measured in Ampere."
+      },
+      {
+        "id": "c5_q12",
+        "examTag": "CGL Tier-I 17/07/2023 (Shift-01)",
+        "question": "Diet : Dietician :: High blood sugar : ?",
+        "answer": "Diabetologist",
+        "options": ["Oncologist", "Diabetologist", "Dermatologist", "Urologist"],
+        "explanation": "Diet is managed by a Dietician; High blood sugar (diabetes) is treated by a Diabetologist."
+      },
+      {
+        "id": "c5_q13",
+        "examTag": "CGL Tier-I 27/07/2023 (Shift-01)",
+        "question": "Ringworm : Skin :: Tapeworm : ?",
+        "answer": "Intestine",
+        "options": ["Intestine", "Blood", "Lungs", "Heart"],
+        "explanation": "Ringworm affects the Skin; Tapeworm is a parasite of the Intestine."
+      },
+      {
+        "id": "c5_q14",
+        "examTag": "SSC MTS 03/05/2023",
+        "question": "Rodent : Rat :: ? : ?",
+        "answer": "Mammal : Man",
+        "options": ["Crockery : Cup", "Mammal : Man", "Pen : Stationery", "Reptile : Elephant"],
+        "explanation": "Biological Class : Member — Rat belongs to the order Rodent; Man belongs to the class Mammal."
+      },
+      {
+        "id": "c5_q15",
+        "examTag": "CGL Pre 12/09/2024 (Shift-02)",
+        "question": "Fountain Pen : Waterman :: Telescope : ?",
+        "answer": "Galileo",
+        "options": ["Galileo", "Macmillan", "Robert Hooke", "Newton"],
+        "explanation": "Lewis Waterman developed the practical Fountain Pen (1884); Galileo popularized the astronomical Telescope."
+      },
+      {
+        "id": "c5_q16",
+        "examTag": "CPO 10/12/2025 (Shift-02)",
+        "question": "7 : 343 :: 6 : ?",
+        "answer": "216",
+        "options": ["36", "216", "343", "1296"],
+        "explanation": "Cube relation (n : n³): 7³ = 343, so 6³ = 216."
+      },
+      {
+        "id": "c5_q18",
+        "examTag": "CGL Tier-I 19/07/2023 (Shift-02)",
+        "question": "15 : 52 :: ? : 106 :: 22 : 73",
+        "answer": "33",
+        "options": ["31", "33", "35", "37"],
+        "explanation": "Rule (×3 + 7): 15×3+7 = 52, 22×3+7 = 73, and 33×3+7 = 106."
+      },
+      {
+        "id": "c5_q19",
+        "examTag": "CGL Tier-I 24/07/2023 (Shift-01)",
+        "question": "29 : 111 :: 72 : ? :: 36 : 139",
+        "answer": "283",
+        "options": ["283", "231", "213", "235"],
+        "explanation": "Rule (×4 − 5): 29×4−5 = 111, 36×4−5 = 139, so 72×4−5 = 283."
+      },
+      {
+        "id": "c5_q20",
+        "examTag": "CGL Tier-I 17/07/2023 (Shift-03)",
+        "question": "6 : 646 :: 5 : ? :: 4 : 190",
+        "answer": "373",
+        "options": ["376", "373", "377", "337"],
+        "explanation": "Rule (n³ × 3 − 2): 6³×3−2 = 646, 4³×3−2 = 190, so 5³×3−2 = 375−2 = 373."
+      },
+      {
+        "id": "c5_q22",
+        "examTag": "CGL Tier-I 21/07/2023 (Shift-03)",
+        "question": "4 : 33 :: ? : 109 :: 8 : 257",
+        "answer": "6",
+        "options": ["5", "6", "7", "9"],
+        "explanation": "Rule (n³ ÷ 2 + 1): 4³÷2+1 = 33, 8³÷2+1 = 257, so 6³÷2+1 = 108+1 = 109."
+      },
+      {
+        "id": "c5_q23",
+        "examTag": "CGL Tier-I 18/07/2023 (Shift-04)",
+        "question": "121 : 10 :: 256 : 15 :: 441 : ?",
+        "answer": "20",
+        "options": ["17", "20", "21", "19"],
+        "explanation": "Rule (√n − 1): √121−1 = 10, √256−1 = 15, so √441−1 = 21−1 = 20."
+      },
+      {
+        "id": "c5_q24",
+        "examTag": "CGL Tier-I 24/07/2023 (Shift-04)",
+        "question": "24 : 2 :: 81 : 3 :: 375 : ?",
+        "answer": "5",
+        "options": ["15", "5", "6", "4"],
+        "explanation": "Rule (3 × n³ : n): 3×2³ = 24, 3×3³ = 81, and 3×5³ = 375 → 5."
+      }
+    ]
+  },
+  {
+    "id": "pyq-class6-animal-gk",
+    "title": "SSC PYQs: Animal, GK & Vocab (Class 6)",
+    "badge": "PYQ Set · Class 6",
+    "icon": "🦁",
+    "keyConcept": "High-yield SSC CGL, CPO, GD, MTS & RRB PYQs covering Animal Sounds/Homes/Young Ones, Rivers, Capitals, Tools, Antonyms, Legal terms, and -ology studies.",
+    "examNote": "Includes Akash Sir's Class 6 GK & Vocab PYQs: Zenith/Nadir, Plaintiff/Petitioner, Mekong/Amazon rivers, and Conchology/Epistemology.",
+    "questions": [
+      {
+        "id": "c6_q25",
+        "examTag": "CPO 09/12/2025 (Shift-01)",
+        "question": "Lion : Forest :: Fish : ?",
+        "answer": "Water",
+        "options": ["Water", "Pond", "Aquarium", "River"],
+        "explanation": "Natural Habitat: Lion lives naturally in a Forest; Fish lives naturally in Water."
+      },
+      {
+        "id": "c6_q26",
+        "examTag": "GD 05/03/2024 (Shift-01)",
+        "question": "BEE : BEEHIVE :: DOG : KENNEL :: BAT : ?",
+        "answer": "CAVE",
+        "options": ["CAVE", "AQUARIUM", "LEAF", "NEST"],
+        "explanation": "Animal : Shelter — Bees live in a Beehive, Dogs in a Kennel, Bats in a Cave."
+      },
+      {
+        "id": "c6_q27",
+        "examTag": "GD 26/02/2024 (Shift-04)",
+        "question": "Tiger : Cub :: Elephant : ?",
+        "answer": "Calf",
+        "options": ["Cub", "Calf", "Lamb", "Foal"],
+        "explanation": "Animal : Young One — Tiger's young is Cub; Elephant's young is Calf."
+      },
+      {
+        "id": "c6_q28",
+        "examTag": "GD 24/02/2024 (Shift-02)",
+        "question": "Penguin : Chick :: Duck : ?",
+        "answer": "Duckling",
+        "options": ["Duckling", "Joey", "Cub", "Calf"],
+        "explanation": "Young One: Penguin → Chick; Duck → Duckling."
+      },
+      {
+        "id": "c6_q29",
+        "examTag": "GD 20/02/2024 (Shift-02)",
+        "question": "ANT : ANTHILL :: DUCK : POND :: HORSE : ?",
+        "answer": "STABLE",
+        "options": ["DEN", "BEEHIVE", "STABLE", "KENNEL"],
+        "explanation": "Animal : Home — Ant lives in an Anthill, Duck in a Pond, Horse in a Stable."
+      },
+      {
+        "id": "c6_q30",
+        "examTag": "CGL Tier-I 05/12/2022 (Shift-04)",
+        "question": "Ant : Antling :: Deer : ?",
+        "answer": "Fawn",
+        "options": ["Fawn", "Cub", "Foal", "Kid"],
+        "explanation": "Young one of an Ant is Antling; young one of a Deer is Fawn."
+      },
+      {
+        "id": "c6_q31",
+        "examTag": "CGL Tier-I 02/12/2022 (Shift-01)",
+        "question": "Panda : Bamboo :: Koala : ?",
+        "answer": "Eucalyptus",
+        "options": ["Bark", "Grass", "Eucalyptus", "Fish"],
+        "explanation": "Primary Diet: Pandas eat Bamboo; Koalas eat Eucalyptus leaves."
+      },
+      {
+        "id": "c6_q32",
+        "examTag": "CGL Tier-I 26/07/2023 (Shift-01)",
+        "question": "Horse : Foal :: ? : ?",
+        "answer": "Cat : Kitten",
+        "options": ["Dog : Mouse", "Hen : Rooster", "Cat : Kitten", "Sheep : Pup"],
+        "explanation": "Animal : Young One — Horse's young is Foal; Cat's young is Kitten."
+      },
+      {
+        "id": "c6_q33",
+        "examTag": "SSC MTS 18/05/2023 (Shift-01)",
+        "question": "Bear : Growl :: Elephant : ?",
+        "answer": "Trumpet",
+        "options": ["Roar", "Trumpet", "Bray", "Hiss"],
+        "explanation": "Animal Sound: A Bear growls; an Elephant trumpets."
+      },
+      {
+        "id": "c6_q_sound",
+        "examTag": "CGL 07/03/2020 (Shift-03)",
+        "question": "Horses : Neigh :: ? : ?",
+        "answer": "Camels : Grunt",
+        "options": ["Bears : Roar", "Elephants : Whine", "Donkeys : Chortle", "Camels : Grunt"],
+        "explanation": "Animal : Sound — Horses neigh; Camels grunt (Bears growl, Elephants trumpet, Donkeys bray)."
+      },
+      {
+        "id": "c6_q_home",
+        "examTag": "RRB Group-D 12/12/2018",
+        "question": "Den : Lion :: Stable : ?",
+        "answer": "Horse",
+        "options": ["Cat", "Dog", "Horse", "Cow"],
+        "explanation": "Shelter : Animal — Lion lives in a Den; Horse lives in a Stable."
+      },
+      {
+        "id": "c6_q34",
+        "examTag": "CPO 11/12/2025 (Shift-02)",
+        "question": "Hermit : Seclusion :: Judge : ?",
+        "answer": "Impartiality",
+        "options": ["Impartiality", "Courtroom", "Audience", "Verdict"],
+        "explanation": "Defining Trait: A Hermit is known for Seclusion; a Judge is known for Impartiality."
+      },
+      {
+        "id": "c6_q35",
+        "examTag": "CGL 12/09/2025 (Shift-01)",
+        "question": "Mekong : Tibet :: Amazon : ?",
+        "answer": "Peru",
+        "options": ["Chile", "Peru", "Colombia", "Brazil"],
+        "explanation": "River Origin: Mekong originates in Tibet; Amazon originates in the Andes of Peru."
+      },
+      {
+        "id": "c6_q36",
+        "examTag": "GD 29/02/2024 (Shift-04)",
+        "question": "Sydney : Australia :: Toronto : ?",
+        "answer": "Canada",
+        "options": ["United States", "Canada", "United Kingdom", "New Zealand"],
+        "explanation": "Major City : Country — Sydney is in Australia; Toronto is in Canada."
+      },
+      {
+        "id": "c6_q37",
+        "examTag": "CPO 10/12/2025 (Shift-02)",
+        "question": "Bread : Flour :: Brick : ?",
+        "answer": "Clay",
+        "options": ["Stone", "Clay", "Water", "Cement"],
+        "explanation": "Product : Raw Material — Bread is made from Flour; Brick is made from Clay."
+      },
+      {
+        "id": "c6_q38",
+        "examTag": "CPO 10/12/2025 (Shift-01)",
+        "question": "Biology : Science :: Song : ?",
+        "answer": "Music",
+        "options": ["Music", "Voice", "Tune", "Composer"],
+        "explanation": "Branch/Item : Parent Field — Biology is a branch of Science; Song belongs to Music."
+      },
+      {
+        "id": "c6_q39",
+        "examTag": "CPO 10/12/2025 (Shift-01)",
+        "question": "Zenith : Nadir :: Success : ?",
+        "answer": "Failure",
+        "options": ["Failure", "Objective", "Career", "Gain"],
+        "explanation": "Antonyms: Zenith (highest point) ↔ Nadir (lowest point); Success ↔ Failure."
+      },
+      {
+        "id": "c6_q40",
+        "examTag": "CGL 14/09/2025 (Shift-01)",
+        "question": "Plaintiff : Complaint :: Petitioner : ?",
+        "answer": "Petition",
+        "options": ["Plea", "Allegation", "Verdict", "Petition"],
+        "explanation": "Legal Filing: A Plaintiff files a Complaint in civil suit; a Petitioner files a Petition."
+      },
+      {
+        "id": "c6_q41",
+        "examTag": "CGL 14/09/2025 (Shift-03)",
+        "question": "Growth : Stagnation :: Success : ?",
+        "answer": "Failure",
+        "options": ["Failure", "Victory", "Progress", "Gain"],
+        "explanation": "Antonyms: Growth ↔ Stagnation; Success ↔ Failure."
+      },
+      {
+        "id": "c6_q42",
+        "examTag": "CGL 13/09/2025 (Shift-01)",
+        "question": "Jurisprudence : Law :: Epistemology : ?",
+        "answer": "Knowledge",
+        "options": ["Logic", "Knowledge", "Ethics", "History"],
+        "explanation": "Field of Study: Jurisprudence is the theory/study of Law; Epistemology is the theory of Knowledge."
+      },
+      {
+        "id": "c6_q43",
+        "examTag": "GD 24/02/2024 (Shift-01)",
+        "question": "Detective : Clues :: Scientist : ?",
+        "answer": "Experiments",
+        "options": ["Dance", "Songs", "Experiments", "Books"],
+        "explanation": "Method of Investigation: A Detective relies on Clues; a Scientist relies on Experiments."
+      },
+      {
+        "id": "c6_q44",
+        "examTag": "SSC Steno 06/08/2025 (Shift-02)",
+        "question": "Surgeon : Knife :: Sculptor : ?",
+        "answer": "Chisel",
+        "options": ["Chisel", "Brush", "Plaster", "Hammer"],
+        "explanation": "Worker : Primary Cutting Tool — Surgeon uses a Knife; Sculptor uses a Chisel."
+      },
+      {
+        "id": "c6_q45",
+        "examTag": "SSC Steno 07/08/2025 (Shift-01)",
+        "question": "Echo : Sound :: Reflection : ?",
+        "answer": "Light",
+        "options": ["Mirror", "Refraction", "Light", "Image"],
+        "explanation": "Bouncing Phenomenon: Echo is reflection of Sound; Reflection is bouncing back of Light."
+      },
+      {
+        "id": "c6_q46",
+        "examTag": "CGL Pre 24/09/2024 (Shift-03)",
+        "question": "Botany : Plants :: Conchology : ?",
+        "answer": "Shells",
+        "options": ["Soil", "Name", "Shells", "Fossil"],
+        "explanation": "Scientific Study: Botany is the study of Plants; Conchology is the study of Mollusc Shells."
+      },
+      {
+        "id": "c6_q48",
+        "examTag": "GD 01/03/2024 (Shift-03)",
+        "question": "Rome : Italy :: Madrid : ?",
+        "answer": "Spain",
+        "options": ["France", "Germany", "Spain", "Portugal"],
+        "explanation": "Capital : Country — Rome is the capital of Italy; Madrid is the capital of Spain."
+      },
+      {
+        "id": "c6_q51",
+        "examTag": "GD 05/03/2024 (Shift-02)",
+        "question": "KASHMIR : PARADISE ON EARTH :: KULLU : VALLEY OF GODS :: DARJEELING : ?",
+        "answer": "CITY OF HILLS",
+        "options": ["CITY OF TEMPLES", "CITY OF HILLS", "CITY OF BEACHES", "CITY OF LAKES"],
+        "explanation": "Famous Sobriquet: Darjeeling is known as the Queen / City of Hills."
+      },
+      {
+        "id": "c6_q52",
+        "examTag": "GD 06/03/2024 (Shift-03)",
+        "question": "BANGLADESH : TAKA :: ARGENTINA : PESO :: JAPAN : ?",
+        "answer": "YEN",
+        "options": ["YEN", "EURO", "DINAR", "YUAN"],
+        "explanation": "Country : Currency — Bangladesh uses Taka, Argentina uses Peso, Japan uses Yen."
+      }
+    ]
+  },
+  {
+    "id": "pyq-class6-letter",
+    "title": "SSC PYQs: Letter & Opposite Pairs (Class 6)",
+    "badge": "Letter PYQs · Class 6",
+    "icon": "🔠",
+    "keyConcept": "Letter-cluster shift, opposite letter sum=27, half-word reversal, and cyclic position analogies from SSC CGL, CHSL, CPO & GD (2024–2025).",
+    "examNote": "Always write place values (A=1..Z=26) first. Check: 1) Opposite sum=27, 2) Uniform shift (±k), 3) Split/reverse segments.",
+    "questions": [
+      {
+        "id": "c6_l74",
+        "examTag": "CPO 09/12/2025 (Shift-02)",
+        "question": "Z X : W V U :: R : ?",
+        "answer": "QPO",
+        "options": ["QPO", "QRP", "RQP", "QOS"],
+        "explanation": "Reverse consecutive sequence: Z(26), X(24) → W(23)V(22)U(21); after R(18) backwards → Q(17)P(16)O(15)."
+      },
+      {
+        "id": "c6_l75",
+        "examTag": "CGL 14/09/2025 (Shift-03)",
+        "question": "BEK : YVP :: CFGL : ?",
+        "answer": "XUTO",
+        "options": ["XUOM", "XUTO", "XUPM", "XVPL"],
+        "explanation": "Opposite letters (Sum = 27): B↔Y, E↔V, K↔P. Similarly C↔X, F↔U, G↔T, L↔O → XUTO."
+      },
+      {
+        "id": "c6_l77",
+        "examTag": "CGL 17/09/2025 (Shift-03)",
+        "question": "AB : IJ :: EF : ?",
+        "answer": "MN",
+        "options": ["MN", "OP", "KL", "NO"],
+        "explanation": "+8 shift on each letter: A(1)+8=I(9), B(2)+8=J(10). So E(5)+8=M(13), F(6)+8=N(14) → MN."
+      },
+      {
+        "id": "c6_l80",
+        "examTag": "CHSL 12/11/2025 (Shift-03)",
+        "question": "TR : RT :: UV : ?",
+        "answer": "VU",
+        "options": ["UV", "TW", "VW", "VU"],
+        "explanation": "Direct letter reversal: TR reversed is RT; UV reversed is VU."
+      },
+      {
+        "id": "c6_l82",
+        "examTag": "CHSL 13/11/2025 (Shift-01)",
+        "question": "CE : XV :: KG : ?",
+        "answer": "PT",
+        "options": ["PS", "QT", "PT", "PR"],
+        "explanation": "Opposite letter pairs (Sum = 27): C(3)+X(24)=27, E(5)+V(22)=27. So K(11)↔P(16), G(7)↔T(20) → PT."
+      },
+      {
+        "id": "c6_l91",
+        "examTag": "GD 07/03/2024 (Shift-03)",
+        "question": "AMG : XJD :: NZT : ?",
+        "answer": "KWQ",
+        "options": ["KWQ", "QRT", "PHJ", "LOV"],
+        "explanation": "−3 shift (cyclic): A(1)−3=X(24), M(13)−3=J(10), G(7)−3=D(4). So N−3=K, Z−3=W, T−3=Q → KWQ."
+      },
+      {
+        "id": "c6_l92",
+        "examTag": "GD 22/02/2024 (Shift-02)",
+        "question": "ELECTRON : TRONCELE :: FUNCTION : TIONCNUF :: CLUSTERS : ?",
+        "answer": "TERSSULC",
+        "options": ["TERSSUCL", "TRESSULC", "TERSSULC", "TERSUSLC"],
+        "explanation": "Take last 4 letters as-is + first 4 letters reversed: CLUS|TERS → TERS + SULC = TERSSULC."
+      },
+      {
+        "id": "c6_l93",
+        "examTag": "CGL Mains 20/01/2025",
+        "question": "# : ORW :: RUZ : % (Find # and %)",
+        "answer": "# = VYD, % = KNS",
+        "options": ["# = VYD, % = KNK", "# = VYD, % = LNS", "# = VYD, % = KNS", "# = UYD, % = KNS"],
+        "explanation": "−7 shift on all 3 letters: VYD − 7 = ORW; RUZ − 7 = KNS."
+      },
+      {
+        "id": "c6_l94",
+        "examTag": "CGL Mains 07/03/2023",
+        "question": "# : KNE :: PQV : % (Find # and %)",
+        "answer": "# = NKF, % = MTU",
+        "options": ["# = NOB, % = SRY", "# = NKF, % = MTU", "# = MOB, % = RTT", "# = HQD, % = MTV"],
+        "explanation": "(−3, +3, −1) shift: N−3=K, K+3=N, F−1=E; P−3=M, Q+3=T, V−1=U."
+      }
+    ]
+  },
+  {
+    "id": "pyq-class7-mains-hash",
+    "title": "CGL Mains: # & % Letter Substitution (Class 7)",
+    "badge": "CGL Mains · Class 7",
+    "icon": "#️⃣",
+    "keyConcept": "In # : B :: C : % Mains problems, find the exact 3-letter shift vector transforming # → B that equally transforms C → %.",
+    "examNote": "Pro tip: Compare the first letter of # and B across the 4 options first—you can eliminate 2–3 options in 5 seconds!",
+    "questions": [
+      {
+        "id": "c7_h00",
+        "examTag": "CGL Mains 20/01/2025",
+        "question": "# : ORW :: RUZ : %",
+        "answer": "# = VYD, % = KNS",
+        "options": ["# = VYD, % = KNK", "# = VYD, % = LNS", "# = VYD, % = KNS", "# = UYD, % = KNS"],
+        "explanation": "Uniform (−7, −7, −7) shift: V(22)−7=O(15), Y(25)−7=R(18), D(4)−7=W(23); R−7=K, U−7=N, Z−7=S."
+      },
+      {
+        "id": "c7_h01",
+        "examTag": "CGL Mains 07/03/2023",
+        "question": "# : KNE :: PQV : %",
+        "answer": "# = NKF, % = MTU",
+        "options": ["# = NOB, % = SRY", "# = NKF, % = MTU", "# = MOB, % = RTT", "# = HQD, % = MTV"],
+        "explanation": "Shift (−3, +3, −1): NKF → KNE (−3, +3, −1); PQV → MTU (−3, +3, −1)."
+      },
+      {
+        "id": "c7_h02",
+        "examTag": "Class 7 Q1",
+        "question": "# : AIP :: MRV : %",
+        "answer": "# = WFN, % = QUX",
+        "options": ["# = ELR, % = QUX", "# = WFN, % = QUX", "# = IOT, % = WFN", "# = QUX, % = ELR"],
+        "explanation": "Shift (+4, +3, +2): W+4=A, F+3=I, N+2=P; M+4=Q, R+3=U, V+2=X."
+      },
+      {
+        "id": "c7_h04",
+        "examTag": "Class 7 Q4",
+        "question": "# : LPR :: PSV : %",
+        "answer": "# = HNT, % = TUT",
+        "options": ["# = HNT, % = TUT", "# = HMR, % = TVW", "# = FNR, % = RVM", "# = FMP, % = RUY"],
+        "explanation": "Shift (+4, +2, −2): H+4=L, N+2=P, T−2=R; P+4=T, S+2=U, V−2=T."
+      },
+      {
+        "id": "c7_h05",
+        "examTag": "Class 7 Q5",
+        "question": "# : MLD :: VAM : %",
+        "answer": "# = PQG, % = SVJ",
+        "options": ["# = YFP, % = BKS", "# = SVJ, % = YFP", "# = PQG, % = SVJ", "# = BKS, % = PQG"],
+        "explanation": "Uniform (−3, −5, −3) shift: P−3=M, Q−5=L, G−3=D; V−3=S, A−5=V, M−3=J."
+      },
+      {
+        "id": "c7_h08",
+        "examTag": "Class 7 Q8",
+        "question": "# : EKN :: RVN : %",
+        "answer": "# = DHL, % = SYP",
+        "options": ["# = DHL, % = SYP", "# = DMK, % = SZQ", "# = CIK, % = PYR", "# = CML, % = PZT"],
+        "explanation": "Shift (+1, +3, +2): D+1=E, H+3=K, L+2=N; R+1=S, V+3=Y, N+2=P."
+      },
+      {
+        "id": "c7_h11",
+        "examTag": "Class 7 Q11",
+        "question": "# : LQT :: AJM : %",
+        "answer": "# = JPR, % = CKO",
+        "options": ["# = JQM, % = CPK", "# = JPT, % = CKR", "# = JRM, % = COP", "# = JPR, % = CKO"],
+        "explanation": "Shift (+2, +1, +2): J+2=L, P+1=Q, R+2=T; A+2=C, J+1=K, M+2=O."
+      },
+      {
+        "id": "c7_h12",
+        "examTag": "Class 7 Q12",
+        "question": "# : UWC :: OHW : %",
+        "answer": "# = SRA, % = QMY",
+        "options": ["# = QMY, % = MCU", "# = MCU, % = KXS", "# = SRA, % = QMY", "# = KXS, % = SRA"],
+        "explanation": "Shift (+2, +5, +2): S+2=U, R+5=W, A+2=C; O+2=Q, H+5=M, W+2=Y."
+      },
+      {
+        "id": "c7_h13",
+        "examTag": "Class 7 Q13",
+        "question": "# : DTF :: URQ : %",
+        "answer": "# = CQG, % = VUP",
+        "options": ["# = DTU, % = VWP", "# = DSG, % = VWM", "# = CQG, % = VUP", "# = CPH, % = UPN"],
+        "explanation": "Shift (+1, +3, −1): C+1=D, Q+3=T, G−1=F; U+1=V, R+3=U, Q−1=P."
+      },
+      {
+        "id": "c7_h14",
+        "examTag": "Class 7 Q14",
+        "question": "# : EPV :: RFS : %",
+        "answer": "# = DNU, % = SHT",
+        "options": ["# = COW, % = SGQ", "# = DMU, % = SGL", "# = CNU, % = THV", "# = DNU, % = SHT"],
+        "explanation": "Shift (+1, +2, +1): D+1=E, N+2=P, U+1=V; R+1=S, F+2=H, S+1=T."
+      },
+      {
+        "id": "c7_h16",
+        "examTag": "Class 7 Q16",
+        "question": "# : DZT :: QMG : %",
+        "answer": "# = YUO, % = VRL",
+        "options": ["# = OYV, % = PYT", "# = YUO, % = VRL", "# = YPG, % = KUL", "# = ZTY, % = VMH"],
+        "explanation": "Uniform (+5, +5, +5) shift: Y+5=D, U+5=Z, O+5=T; Q+5=V, M+5=R, G+5=L."
+      },
+      {
+        "id": "c7_h17",
+        "examTag": "Class 7 Q17",
+        "question": "# : CRX :: ELU : %",
+        "answer": "# = APW, % = GNV",
+        "options": ["# = BIY, % = HNW", "# = AHW, % = GMY", "# = APW, % = GNV", "# = BPU, % = DNY"],
+        "explanation": "Shift (+2, +2, +1): A+2=C, P+2=R, W+1=X; E+2=G, L+2=N, U+1=V."
+      },
+      {
+        "id": "c7_h18",
+        "examTag": "Class 7 Q18",
+        "question": "# : HNV :: GVO : %",
+        "answer": "# = FMU, % = IWP",
+        "options": ["# = FNW, % = QHT", "# = DNU, % = JHS", "# = DMU, % = SWT", "# = FMU, % = IWP"],
+        "explanation": "Shift (+2, +1, +1): F+2=H, M+1=N, U+1=V; G+2=I, V+1=W, O+1=P."
+      },
+      {
+        "id": "c7_h19",
+        "examTag": "Class 7 Q19",
+        "question": "# : IFL :: KHN : %",
+        "answer": "# = DAG, % = PMS",
+        "options": ["# = LPG, % = NUY", "# = DAG, % = PMS", "# = CJS, % = KJI", "# = KHY, % = NHU"],
+        "explanation": "Uniform (+5, +5, +5) shift: D+5=I, A+5=F, G+5=L; K+5=P, H+5=M, N+5=S."
+      },
+      {
+        "id": "c7_h20",
+        "examTag": "Class 7 Q20",
+        "question": "# : OWF :: VDM : %",
+        "answer": "# = TBK, % = QYH",
+        "options": ["# = TBK, % = QYU", "# = TBM, % = QYH", "# = TBK, % = QYH", "# = TYK, % = QYH"],
+        "explanation": "Uniform (−5, −5, −5) shift: T−5=O, B−5=W, K−5=F; V−5=Q, D−5=Y, M−5=H."
+      }
+    ]
+  },
+  {
+    "id": "pyq-class7-mains-xy",
+    "title": "CGL Mains: X & Y Number Substitution (Class 7)",
+    "badge": "CGL Mains · Class 7",
+    "icon": "🧮",
+    "keyConcept": "In X : B :: C : Y questions, choose the (X, Y) pair so both sides obey the identical arithmetic or power relation.",
+    "examNote": "Test simple addition/subtraction or division/multiplication first, then squares (n², (n+k)²) and cubes (n³ ± k, n³ + n).",
+    "questions": [
+      {
+        "id": "c7_xy22",
+        "examTag": "Class 7 Q22",
+        "question": "X : 10 :: 3600 : Y",
+        "answer": "X = 400, Y = 900",
+        "options": ["X = 600, Y = 400", "X = 200, Y = 800", "X = 800, Y = 600", "X = 400, Y = 900"],
+        "explanation": "Product relation / √X : 400 = 20² (20÷2 = 10) and 3600 = 60² (60÷2 = 30 → 30² = 900), or √400×√900 = 600."
+      },
+      {
+        "id": "c7_xy26",
+        "examTag": "Class 7 Q26",
+        "question": "X : 27 :: 18 : Y",
+        "answer": "X = 9, Y = 108",
+        "options": ["X = 6, Y = 180", "X = 9, Y = 108", "X = 8, Y = 108", "X = 12, Y = 180"],
+        "explanation": "Rule (n² ÷ 3): 9² ÷ 3 = 81 ÷ 3 = 27; 18² ÷ 3 = 324 ÷ 3 = 108."
+      },
+      {
+        "id": "c7_xy27",
+        "examTag": "Class 7 Q27",
+        "question": "X : 509 :: 540 : Y",
+        "answer": "X = 480, Y = 569",
+        "options": ["X = 480, Y = 596", "X = 408, Y = 569", "X = 480, Y = 569", "X = 408, Y = 596"],
+        "explanation": "Constant +29 shift: 480 + 29 = 509; 540 + 29 = 569."
+      },
+      {
+        "id": "c7_xy30",
+        "examTag": "Class 7 Q30",
+        "question": "X : 1328 :: 6 : Y",
+        "answer": "X = 11, Y = 213",
+        "options": ["X = 11, Y = 213", "X = 10, Y = 219", "X = 12, Y = 213", "X = 11, Y = 219"],
+        "explanation": "Rule (n³ − 3): 11³ − 3 = 1331 − 3 = 1328; 6³ − 3 = 216 − 3 = 213."
+      },
+      {
+        "id": "c7_xy31",
+        "examTag": "Class 7 Q31",
+        "question": "X : 13 :: 296 : Y",
+        "answer": "X = 104, Y = 37",
+        "options": ["X = 136, Y = 68", "X = 104, Y = 37", "X = 124, Y = 52", "X = 118, Y = 41"],
+        "explanation": "Rule (÷ 8): 104 ÷ 8 = 13; 296 ÷ 8 = 37."
+      },
+      {
+        "id": "c7_xy32",
+        "examTag": "Class 7 Q32",
+        "question": "X : 552 :: 541 : Y",
+        "answer": "X = 319, Y = 774",
+        "options": ["X = 391, Y = 768", "X = 290, Y = 690", "X = 319, Y = 774", "X = 268, Y = 670"],
+        "explanation": "Constant +233 shift: 319 + 233 = 552; 541 + 233 = 774."
+      },
+      {
+        "id": "c7_xy33",
+        "examTag": "Class 7 Q33",
+        "question": "X : 64 :: 144 : Y",
+        "answer": "X = 16, Y = 1728",
+        "options": ["X = 100, Y = 121", "X = 16, Y = 1728", "X = 25, Y = 169", "X = 25, Y = 225"],
+        "explanation": "Rule (n² : n³): 4² = 16 → 4³ = 64; 12² = 144 → 12³ = 1728."
+      },
+      {
+        "id": "c7_xy34",
+        "examTag": "Class 7 Q34",
+        "question": "X : 1342 :: 8 : Y",
+        "answer": "X = 11, Y = 520",
+        "options": ["X = 9, Y = 350", "X = 10, Y = 960", "X = 10, Y = 730", "X = 11, Y = 520"],
+        "explanation": "Rule (n³ + n): 11³ + 11 = 1331 + 11 = 1342; 8³ + 8 = 512 + 8 = 520."
+      },
+      {
+        "id": "c7_xy36",
+        "examTag": "Class 7 Q36",
+        "question": "X : 679 :: 864 : Y",
+        "answer": "X = 825, Y = 718",
+        "options": ["X = 812, Y = 756", "X = 825, Y = 718", "X = 898, Y = 649", "X = 834, Y = 704"],
+        "explanation": "Constant −146 shift: 825 − 146 = 679; 864 − 146 = 718."
+      },
+      {
+        "id": "c7_xy37",
+        "examTag": "Class 7 Q37",
+        "question": "X : 346 :: 9 : Y",
+        "answer": "X = 7, Y = 732",
+        "options": ["X = 7, Y = 732", "X = 8, Y = 756", "X = 8, Y = 612", "X = 6, Y = 729"],
+        "explanation": "Rule (n³ + 3): 7³ + 3 = 343 + 3 = 346; 9³ + 3 = 729 + 3 = 732."
+      },
+      {
+        "id": "c7_xy40",
+        "examTag": "Class 7 Q40",
+        "question": "X : 243 :: 17 : Y",
+        "answer": "X = 25, Y = 171",
+        "options": ["X = 34, Y = 148", "X = 25, Y = 171", "X = 27, Y = 156", "X = 31, Y = 169"],
+        "explanation": "Rule ((n + 2) × 9): (25 + 2) × 9 = 243; (17 + 2) × 9 = 19 × 9 = 171."
+      },
+      {
+        "id": "c7_xy41",
+        "examTag": "Class 7 Q41",
+        "question": "X : 529 :: 21 : Y",
+        "answer": "X = 18, Y = 676",
+        "options": ["X = 14, Y = 529", "X = 12, Y = 729", "X = 11, Y = 625", "X = 18, Y = 676"],
+        "explanation": "Rule (n + 5)²: (18 + 5)² = 23² = 529; (21 + 5)² = 26² = 676."
+      },
+      {
+        "id": "c7_xy42",
+        "examTag": "Class 7 Q42",
+        "question": "X : 521 :: 794 : Y",
+        "answer": "X = 659, Y = 656",
+        "options": ["X = 628, Y = 594", "X = 674, Y = 588", "X = 698, Y = 612", "X = 659, Y = 656"],
+        "explanation": "Constant −138 shift: 659 − 138 = 521; 794 − 138 = 656."
+      },
+      {
+        "id": "c7_xy43",
+        "examTag": "Class 7 Q43",
+        "question": "X : 23 :: 476 : Y",
+        "answer": "X = 322, Y = 34",
+        "options": ["X = 314, Y = 21", "X = 322, Y = 34", "X = 368, Y = 27", "X = 346, Y = 29"],
+        "explanation": "Rule (÷ 14): 322 ÷ 14 = 23; 476 ÷ 14 = 34."
+      },
+      {
+        "id": "c7_xy44",
+        "examTag": "Class 7 Q44",
+        "question": "X : 58 :: 430 : Y",
+        "answer": "X = 295, Y = 85",
+        "options": ["X = 295, Y = 85", "X = 355, Y = 95", "X = 310, Y = 70", "X = 260, Y = 90"],
+        "explanation": "Rule (n × 5 + 5): 58 × 5 + 5 = 295; 85 × 5 + 5 = 430."
+      }
+    ]
+  },
+  {
+    "id": "pyq-class8-mix-test",
+    "title": "Class 8: Full Analogy Mix Test (76 PYQs)",
+    "badge": "Mix Test · Class 8",
+    "icon": "🏆",
+    "keyConcept": "Complete 75-question + Triplet Set mixed exam test from Class 8 covering Science, General Knowledge, Vocab, Letter/Alphanumeric, and Number Analogies.",
+    "examNote": "Questions 1–25: Science & Biology; 26–50: General Knowledge & Verbal; 51–75 + Triplet: Mixed Reasoning Speed Test.",
+    "questions": [
+      { "id": "c8_00", "examTag": "Class 8 Triplet", "question": "Find the set sharing the same relation as (40, 122, 4) and (30, 101, 13)", "answer": "(25, 80, 7)", "options": ["(25, 80, 7)", "(20, 68, 5)", "(35, 110, 9)", "(18, 60, 4)"], "explanation": "Whole-number rule (3A + C − 2 = B): 3(40)+4−2 = 122; 3(30)+13−2 = 101; 3(25)+7−2 = 80." },
+      { "id": "c8_01", "examTag": "Class 8 Q1", "question": "Gravity : Discovery :: Telephone : ?", "answer": "Invention", "options": ["Experiment", "Exploration", "Construction", "Invention"], "explanation": "Gravity was a natural law discovered; Telephone was a man-made device invented." },
+      { "id": "c8_02", "examTag": "Class 8 Q2", "question": "Virus : Disease :: Exercise : ?", "answer": "Health", "options": ["Cycling", "Walking", "Health", "Jogging"], "explanation": "Cause & Effect: Virus leads to Disease; Exercise leads to Health." },
+      { "id": "c8_03", "examTag": "Class 8 Q3", "question": "Microscope : Telescope :: Magnifying glass : ?", "answer": "Binoculars", "options": ["Binoculars", "Kaleidoscope", "Camera", "Projector"], "explanation": "Near-object magnifier : Distant-object viewer :: Magnifying glass : Binoculars." },
+      { "id": "c8_04", "examTag": "Class 8 Q4", "question": "Clock : Time :: Thermometer : ?", "answer": "Temperature", "options": ["Temperature", "Fever", "Illness", "Weather"], "explanation": "Instrument : Parameter measured." },
+      { "id": "c8_05", "examTag": "Class 8 Q5", "question": "Tongue : Taste :: Lungs : ?", "answer": "Respiration", "options": ["Respiration", "Circulation", "Sensation", "Sweating"], "explanation": "Organ : Primary function." },
+      { "id": "c8_06", "examTag": "Class 8 Q6", "question": "Photosynthesis = sunlight :: ? = ?", "answer": "Writing = pen", "options": ["Writing = pen", "Book = magazine", "Printer = deskjet", "Fan = light"], "explanation": "Activity requires essential medium/instrument: Photosynthesis needs sunlight; Writing needs a pen." },
+      { "id": "c8_07", "examTag": "Class 8 Q7", "question": "Skin : Hair :: Land : ?", "answer": "Grass", "options": ["Ore", "Dust", "Grass", "Mineral"], "explanation": "Natural outer growth on surface: Hair grows on Skin; Grass grows on Land." },
+      { "id": "c8_08", "examTag": "Class 8 Q8", "question": "Petrol : Car :: Electricity : ?", "answer": "Bulb", "options": ["Goods", "Bulb", "Darkness", "Room"], "explanation": "Energy source powers device: Petrol runs Car; Electricity runs Bulb." },
+      { "id": "c8_09", "examTag": "Class 8 Q9", "question": "Monarch : ? :: Anaconda : Cobra Snake", "answer": "Butterfly", "options": ["Butterfly", "Queen", "Royal", "Venom"], "explanation": "Species relationship: Anaconda & Cobra are snakes; Monarch is a Butterfly." },
+      { "id": "c8_10", "examTag": "Class 8 Q10", "question": "Shadow : Light :: Reflection : ?", "answer": "Water", "options": ["Cloth", "Dirt", "Water", "Air"], "explanation": "Shadow is formed by Light; Reflection is seen on Water." },
+      { "id": "c8_11", "examTag": "Class 8 Q11", "question": "Chemistry : Atom :: Biology : ?", "answer": "Cells", "options": ["Molecules", "Neurons", "Biometrics", "Cells"], "explanation": "Basic structural unit: Atom in Chemistry; Cells in Biology." },
+      { "id": "c8_12", "examTag": "Class 8 Q12", "question": "Earth : Blue :: Mars : ?", "answer": "Red", "options": ["Black", "Red", "Green", "Brown"], "explanation": "Earth is the Blue Planet; Mars is the Red Planet." },
+      { "id": "c8_13", "examTag": "Class 8 Q13", "question": "Mother : Child :: Cloud : ?", "answer": "Rain", "options": ["Rain", "Lightning", "Water", "Weather"], "explanation": "Producer : Product — Mother gives birth to Child; Cloud produces Rain." },
+      { "id": "c8_14", "examTag": "Class 8 Q14", "question": "Rice : Carbohydrate :: Sprouted Grains : ?", "answer": "Protein", "options": ["Water", "Protein", "Heat", "Fat"], "explanation": "Primary nutrient: Rice is rich in Carbohydrate; Sprouted grains are rich in Protein." },
+      { "id": "c8_15", "examTag": "Class 8 Q15", "question": "Work : Joule :: Power : ?", "answer": "Watt", "options": ["Ohm", "Volt", "Watt", "Power"], "explanation": "Quantity : SI Unit." },
+      { "id": "c8_16", "examTag": "Class 8 Q16", "question": "Hygrometer : Humidity :: Barometer : ?", "answer": "Pressure", "options": ["Speed", "Pressure", "Temperature", "Current"], "explanation": "Hygrometer measures Humidity; Barometer measures Atmospheric Pressure." },
+      { "id": "c8_17", "examTag": "Class 8 Q17", "question": "Cholera : Water :: ? : ?", "answer": "Malaria : Mosquito", "options": ["Malaria : Mosquito", "Cat : Plague", "Poison : Death", "Medicine : Disease"], "explanation": "Disease : Carrier/Vector — Cholera spreads via Water; Malaria spreads via Mosquito." },
+      { "id": "c8_18", "examTag": "Class 8 Q18", "question": "Earth : Sun :: ? : ?", "answer": "Moon : Earth", "options": ["Universe : Space", "Moon : Earth", "Sun : Galaxy", "Mars : Jupiter"], "explanation": "Orbital pair: Earth revolves around Sun; Moon revolves around Earth." },
+      { "id": "c8_19", "examTag": "Class 8 Q19", "question": "Speedometer : Speed :: Ammeter : ?", "answer": "Current", "options": ["Mass", "Earthquake", "Current", "Wind"], "explanation": "Measuring Instrument : Quantity — Ammeter measures Electric Current." },
+      { "id": "c8_20", "examTag": "Class 8 Q20", "question": "Magnetic field : Oersted :: Power : ?", "answer": "Watt", "options": ["Litre", "Metre", "Watt", "Volt"], "explanation": "Oersted is unit of magnetic field strength; Watt is unit of Power." },
+      { "id": "c8_21", "examTag": "Class 8 Q21", "question": "Iron : Fe :: Silver : ?", "answer": "Ag", "options": ["Na", "Cl", "Ag", "K"], "explanation": "Element : Chemical Symbol — Iron is Fe; Silver is Ag (Argentum)." },
+      { "id": "c8_22", "examTag": "Class 8 Q22", "question": "Glass : Transparent :: Wood : ?", "answer": "Opaque", "options": ["Paint", "Furniture", "Block", "Opaque"], "explanation": "Optical property: Glass is Transparent; Wood is Opaque." },
+      { "id": "c8_23", "examTag": "Class 8 Q23", "question": "Entomology : Insects :: Etymology : ?", "answer": "Words", "options": ["Plants", "Words", "Books", "Satellites"], "explanation": "Entomology studies Insects; Etymology studies origin of Words." },
+      { "id": "c8_24", "examTag": "Class 8 Q24", "question": "Moth : Insect :: Mouse : ?", "answer": "Rodent", "options": ["Rodent", "Cat", "Mole", "Rat"], "explanation": "Biological group: Moth is an Insect; Mouse is a Rodent." },
+      { "id": "c8_25", "examTag": "Class 8 Q25", "question": "Pediatrics : Children :: Neurology : ?", "answer": "Brain", "options": ["Veins", "Eyes", "Brain", "Heart"], "explanation": "Medical branch : Target — Pediatrics treats Children; Neurology treats Brain & nerves." },
+      { "id": "c8_26", "examTag": "Class 8 Q26", "question": "Writer : Pen :: Tailor : ?", "answer": "Needle", "options": ["Axe", "Needle", "Saw", "Surgeon's knife"], "explanation": "Worker : Primary Tool." },
+      { "id": "c8_27", "examTag": "Class 8 Q27", "question": "Shirt : Dress :: Necklace : ?", "answer": "Jewellery", "options": ["Chain", "Gold", "Jewellery", "Neck"], "explanation": "Item : Category — Shirt is a Dress; Necklace is Jewellery." },
+      { "id": "c8_28", "examTag": "Class 8 Q28", "question": "Bihar : Jharkhand :: Chhattisgarh : ?", "answer": "Madhya Pradesh", "options": ["Maharashtra", "Ranchi", "Raipur", "Madhya Pradesh"], "explanation": "State bifurcation (2000): Jharkhand separated from Bihar; Chhattisgarh separated from Madhya Pradesh." },
+      { "id": "c8_29", "examTag": "Class 8 Q29", "question": "Happiness : Sorrow :: Inequality : ?", "answer": "Harmony", "options": ["Competition", "Harmony", "War", "Anger"], "explanation": "Antonyms: Happiness ↔ Sorrow; Inequality/Discord (वैषम्य) ↔ Harmony (समरसता)." },
+      { "id": "c8_30", "examTag": "Class 8 Q30", "question": "Paper : Stapler :: Clothes : ?", "answer": "Hanger", "options": ["Detergent", "Dryer", "Hanger", "Washing Machine"], "explanation": "Object : Holder — Paper is held by Stapler; Clothes are held on a Hanger." },
+      { "id": "c8_31", "examTag": "Class 8 Q31", "question": "Sugarcane : Jaggery :: Coconut : ?", "answer": "Coconut husk", "options": ["Seashore", "Fruit", "Coconut husk", "White"], "explanation": "Source : By-product — Jaggery is obtained from Sugarcane; Coconut husk/coir from Coconut." },
+      { "id": "c8_32", "examTag": "Class 8 Q32", "question": "Poem : Stanza :: Book : ?", "answer": "Page", "options": ["Story", "Page", "Printing", "Language"], "explanation": "Whole : Unit — A Poem consists of Stanzas; a Book consists of Pages." },
+      { "id": "c8_33", "examTag": "Class 8 Q33", "question": "Paper : Glue :: Brick : ?", "answer": "Mortar", "options": ["Mason", "Mortar", "Stone", "Wall"], "explanation": "Material : Binder — Paper is joined with Glue; Bricks are joined with Mortar." },
+      { "id": "c8_34", "examTag": "Class 8 Q34", "question": "Hand : Thumb :: Pen : ?", "answer": "Nib", "options": ["Finger", "Holder", "Paper", "Nib"], "explanation": "Whole : Essential Tip/Part." },
+      { "id": "c8_35", "examTag": "Class 8 Q35", "question": "India : Cheetah :: Nepal : ?", "answer": "Rhinoceros", "options": ["Lion", "Cow", "Rhinoceros", "Leopard"], "explanation": "Country : Signature Wild Fauna — India (Cheetah) :: Nepal (One-horned Rhinoceros)." },
+      { "id": "c8_36", "examTag": "Class 8 Q36", "question": "Patient : Doctor :: Student : ?", "answer": "Teacher", "options": ["Class Hero", "School", "Teacher", "Lectures"], "explanation": "Guided : Guide — Patient is guided by Doctor; Student is guided by Teacher." },
+      { "id": "c8_37", "examTag": "Class 8 Q37", "question": "Patient : Calm :: Excited : ?", "answer": "Angry", "options": ["Arrogant", "Boring", "Quiet", "Angry"], "explanation": "Emotional intensity/synonym: Patient → Calm; Excited → Angry." },
+      { "id": "c8_38", "examTag": "Class 8 Q38", "question": "Nature : Natural :: Nutrition : ?", "answer": "Nurtured", "options": ["Natural", "Nurtured", "Character", "Special"], "explanation": "Noun : Adjective/Participle — Nature → Natural; Nutrition → Nurtured (पोषण → पोषित)." },
+      { "id": "c8_39", "examTag": "Class 8 Q39", "question": "R K Narayan : Novel :: R K Laxman : ?", "answer": "Cartoon", "options": ["Art", "Comics", "Advertisement", "Cartoon"], "explanation": "Famous Creator : Medium — R. K. Narayan (Novels); R. K. Laxman (Cartoons)." },
+      { "id": "c8_40", "examTag": "Class 8 Q40", "question": "Nepal : Cow :: India : ?", "answer": "Tiger", "options": ["Tiger", "Lion", "Peacock", "Rhinoceros"], "explanation": "Country : National Animal — Nepal's is Cow; India's is Tiger." },
+      { "id": "c8_41", "examTag": "Class 8 Q41", "question": "Himalaya : Ganga :: Satpura : ?", "answer": "Narmada", "options": ["Kaveri", "Narmada", "Godavari", "Yamuna"], "explanation": "Mountain Range : River — Ganga originates in Himalayas; Narmada flows along Satpura/Vindhya." },
+      { "id": "c8_42", "examTag": "Class 8 Q42", "question": "Assam : Tezpur :: Kerala : ?", "answer": "Kochi", "options": ["Jaipur", "Midnapore", "Thenzawl", "Kochi"], "explanation": "State : Major City — Tezpur is in Assam; Kochi is in Kerala." },
+      { "id": "c8_43", "examTag": "Class 8 Q43", "question": "Daman and Diu : Daman :: Andaman and Nicobar : ?", "answer": "Port Blair", "options": ["Nicobar", "Indira Point", "Garcharma", "Port Blair"], "explanation": "Union Territory : Capital." },
+      { "id": "c8_44", "examTag": "Class 8 Q44", "question": "Soldier : War tank :: Farmer : ?", "answer": "Tractor", "options": ["Water", "Crops", "Land", "Tractor"], "explanation": "Operator : Heavy Vehicle — Soldier uses War tank; Farmer uses Tractor." },
+      { "id": "c8_45", "examTag": "Class 8 Q45", "question": "Bed : Pillow :: Sofa : ?", "answer": "Mattress", "options": ["Cover", "Bedsheet", "Upholstery", "Mattress"], "explanation": "Furniture : Cushioned Pad (गद्दी)." },
+      { "id": "c8_46", "examTag": "Class 8 Q46", "question": "Sri Lanka : Island :: India : ?", "answer": "Peninsula", "options": ["Asia", "The ocean", "Peninsula", "Plateau"], "explanation": "Geographic Landform: Sri Lanka is an Island; India is a Peninsula." },
+      { "id": "c8_47", "examTag": "Class 8 Q47", "question": "Mason : Construction :: Mechanic : ?", "answer": "Repair", "options": ["Cars", "Appliances", "Factory", "Repair"], "explanation": "Worker : Primary Action — Mason does Construction; Mechanic does Repair." },
+      { "id": "c8_48", "examTag": "Class 8 Q48", "question": "Dog : Guard :: Horse : ?", "answer": "Ride", "options": ["Cart", "Saddle", "Stable", "Ride"], "explanation": "Animal : Primary Utility — Dog is used to Guard; Horse is used to Ride." },
+      { "id": "c8_49", "examTag": "Class 8 Q49", "question": "Cupboard : Storage :: Chair : ?", "answer": "Sitting", "options": ["Keeping things", "Lying down", "Sitting", "Standing up"], "explanation": "Furniture : Function — Cupboard is for Storage; Chair is for Sitting." },
+      { "id": "c8_50", "examTag": "Class 8 Q50", "question": "Import : Export :: Expenditure : ?", "answer": "Revenue", "options": ["Deposit (Credit)", "Revenue", "Budget", "Economy"], "explanation": "Economic Antonyms: Import ↔ Export; Expenditure ↔ Revenue." },
+      { "id": "c8_51", "examTag": "Class 8 Q51", "question": "India : Royal Bengal Tiger :: Australia : ?", "answer": "Kangaroo", "options": ["Horse", "Dragon", "Kangaroo", "Elephant"], "explanation": "Country : National Animal." },
+      { "id": "c8_52", "examTag": "Class 8 Q52", "question": "U39R : P118M :: F18A : ? :: G72K : B217F", "answer": "A55V", "options": ["C55V", "A55W", "A55V", "B55U"], "explanation": "Letters −5; Middle number ×3 + 1: F−5=A, 18×3+1=55, A−5=V → A55V." },
+      { "id": "c8_53", "examTag": "Class 8 Q53", "question": "Plumbline : Mason :: ? : ?", "answer": "Saw : Carpenter", "options": ["Stethoscope : Sculptor", "Saw : Carpenter", "Author : Pen", "Warrior : Sword"], "explanation": "Tool : Worker (Watch order! Plumbline is tool of Mason; Saw is tool of Carpenter)." },
+      { "id": "c8_54", "examTag": "Class 8 Q54", "question": "E25I : A5E :: Z49T : V7P :: P144K : ?", "answer": "L12G", "options": ["L12H", "L12G", "L14G", "L13G"], "explanation": "Letters −4; Middle number = √n: P−4=L, √144=12, K−4=G → L12G." },
+      { "id": "c8_55", "examTag": "Class 8 Q55", "question": "Friend : Foe :: Die : ?", "answer": "Live", "options": ["End", "Live", "Life", "Cry"], "explanation": "Antonyms: Friend ↔ Foe; Die ↔ Live." },
+      { "id": "c8_56", "examTag": "Class 8 Q56", "question": "25 : 37 :: 49 : ?", "answer": "65", "options": ["42", "56", "64", "65"], "explanation": "Rule n² : (n+1)² + 1 → 5² : 6²+1; 7² : 8²+1 = 65." },
+      { "id": "c8_57", "examTag": "Class 8 Q57", "question": "Passenger : Bus :: ? : ?", "answer": "Aeronaut : Hot air balloon", "options": ["Aeronaut : Hot air balloon", "Pirate : Ship", "Pilot : Aircraft", "Astronaut : Aircraft"], "explanation": "Rider/Traveller : Conveyance — Passenger travels in a Bus; Aeronaut rides in a Hot air balloon." },
+      { "id": "c8_58", "examTag": "Class 8 Q58", "question": "PRO : LJM :: ZEN : BWN :: ? : ?", "answer": "KLP : QPL", "options": ["GUN : UGM", "KLP : QPL", "DEN : WWN", "NYZ : MCB"], "explanation": "Sum of letter positions = 28: K(11)+Q(17)=28, L(12)+P(16)=28, P(16)+L(12)=28." },
+      { "id": "c8_59", "examTag": "Class 8 Q59", "question": "Law : Order :: Crime : ?", "answer": "Punishment", "options": ["War", "Punishment", "Peace", "Criminal"], "explanation": "Law brings Order; Crime leads to Punishment." },
+      { "id": "c8_60", "examTag": "Class 8 Q60", "question": "225 : 20 :: 352 : ?", "answer": "30", "options": ["30", "29", "27", "25"], "explanation": "Product of digits: 2×2×5 = 20; 3×5×2 = 30." },
+      { "id": "c8_61", "examTag": "Class 8 Q61", "question": "Goose : Geese :: ? : ?", "answer": "Pant : Pants", "options": ["Jacket : Jacket", "Shirts : Shirt", "Pant : Pants", "Socks : Sock"], "explanation": "Singular : Plural — Goose → Geese; Pant → Pants." },
+      { "id": "c8_62", "examTag": "Class 8 Q62", "question": "Physician : Treatment :: Judge : ?", "answer": "Judgment", "options": ["Lawyer", "Court", "Judgment", "Arrest"], "explanation": "Professional : Output — Physician gives Treatment; Judge gives Judgment." },
+      { "id": "c8_63", "examTag": "Class 8 Q63", "question": "19 : 34 :: 5 : 6 :: 27 : ?", "answer": "50", "options": ["50", "67", "52", "63"], "explanation": "Rule (×2 − 4): 19×2−4 = 34, 5×2−4 = 6, 27×2−4 = 50." },
+      { "id": "c8_64", "examTag": "Class 8 Q64", "question": "Electric Current : Ampere :: ? : ?", "answer": "Force : Newton", "options": ["Temperature : Watt", "Joule : Work", "Resistance : Seconds", "Force : Newton"], "explanation": "Physical Quantity : SI Unit (Joule : Work is reversed order)." },
+      { "id": "c8_65", "examTag": "Class 8 Q65", "question": "EI : DF :: HM : ?", "answer": "GJ", "options": ["ZJ", "GJ", "ST", "LT"], "explanation": "Shift (−1, −3): E−1=D, I−3=F; H−1=G, M−3=J → GJ." },
+      { "id": "c8_66", "examTag": "Class 8 Q66", "question": "Master : Disciple :: ? : ?", "answer": "Coach : Player", "options": ["Coach : Player", "Cup : Plate", "Tea : Coffee", "Doctor : Medicine"], "explanation": "Mentor : Trainee — Master trains Disciple; Coach trains Player." },
+      { "id": "c8_67", "examTag": "Class 8 Q67", "question": "104 : 13 :: ? : 37 :: 168 : 21", "answer": "296", "options": ["304", "248", "296", "280"], "explanation": "Rule (÷ 8 / × 8): 13×8 = 104, 21×8 = 168, 37×8 = 296." },
+      { "id": "c8_68", "examTag": "Class 8 Q68", "question": "Compass : Ship :: Vastu : ?", "answer": "Home", "options": ["Building", "Flat", "Home", "Land"], "explanation": "Directional guidance: Compass guides Ship navigation; Vastu guides Home orientation." },
+      { "id": "c8_69", "examTag": "Class 8 Q69", "question": "14 : 238 :: 18 : ?", "answer": "342", "options": ["301", "342", "651", "405"], "explanation": "Multiple rule: 14×17 = 238, 18×19 = 342 (n × (n + n/2 − 4) or n × (n+3) vs n(n+1) — 342 is exact multiple of 18)." },
+      { "id": "c8_70", "examTag": "Class 8 Q70", "question": "Speech : Dumb :: Light : ?", "answer": "Blind", "options": ["Deaf", "Sun", "Blind", "Bright"], "explanation": "Sense/Ability : Deprivation — Lack of Speech is Dumb; Lack of Light/Sight is Blind." },
+      { "id": "c8_71", "examTag": "Class 8 Q71", "question": "10 : 55 :: 12 : 65 :: 18 : ?", "answer": "95", "options": ["85", "90", "95", "92"], "explanation": "Rule (×5 + 5): 10×5+5 = 55, 12×5+5 = 65, 18×5+5 = 95." },
+      { "id": "c8_72", "examTag": "Class 8 Q72", "question": "EV : KP :: TG : ?", "answer": "ZA", "options": ["ZA", "AZ", "ZZ", "AA"], "explanation": "First +6, Second −6 (also opposite pairs): T+6=Z, G−6=A → ZA." },
+      { "id": "c8_73", "examTag": "Class 8 Q73", "question": "Earth : Sun :: ? : ?", "answer": "Moon : Earth", "options": ["Cosmos : Space", "Moon : Earth", "Sun : Galaxy", "Mars : Jupiter"], "explanation": "Satellite : Host Body — Earth orbits Sun; Moon orbits Earth." },
+      { "id": "c8_74", "examTag": "Class 8 Q74", "question": "MAKING : KGMANI :: CAPETO : ?", "answer": "POCATE", "options": ["POCATE", "POTECA", "POCAET", "POACTE"], "explanation": "Positional permutation [2, 5, 0, 1, 4, 3]: C(0)A(1)P(2)E(3)T(4)O(5) → P O C A T E." },
+      { "id": "c8_75", "examTag": "Class 8 Q75", "question": "7 : 36 :: 16 : 225 :: 21 : ?", "answer": "400", "options": ["400", "385", "441", "395"], "explanation": "Rule (n − 1)²: (7−1)² = 36, (16−1)² = 225, (21−1)² = 20² = 400." }
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette: deep indigo foundation with lively mint and coral accents. -->
+    <color name="navy">#4F46E5</color>
+    <color name="navy_dark">#27235F</color>
+    <color name="navy_light">#6366F1</color>
+    <color name="amber">#14B8A6</color>
+    <color name="amber_light">#CCFBF1</color>
+    <color name="amber_dark">#0F766E</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="app_background">#F7F8FC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="icon_background">#EEF0FF</color>
+    <color name="text_muted">#667085</color>
+    <color name="divider">#E6E8F0</color>
+    <color name="option_neutral">#FFFFFF</color>
+
+    <color name="correct_green">#168A62</color>
+    <color name="correct_bg">#E7F8F0</color>
+    <color name="wrong_red">#D14D5B</color>
+    <color name="wrong_bg">#FDECEE</color>
+
+    <color name="streak_start">#3730A3</color>
+    <color name="streak_end">#6366F1</color>
+
+    <color name="pill_blue_bg">#E8EEFF</color>
+    <color name="pill_green_bg">#E3F8F1</color>
+    <color name="pill_yellow_bg">#FFF4D6</color>
+    <color name="pill_pink_bg">#FDE8EC</color>
+    <color name="pill_purple_bg">#F0EAFE</color>
+
+    <color name="table_row_1">#E8EEFF</color>
+    <color name="table_row_2">#E0F7F4</color>
+    <color name="table_row_3">#E7F8EB</color>
+    <color name="table_row_4">#F2F9E1</color>
+    <color name="table_row_5">#FFF5D6</color>
+    <color name="table_row_6">#FFEFE2</color>
+    <color name="table_row_7">#FDE8EC</color>
+    <color name="table_row_8">#F1EAFF</color>
+    <color name="table_row_9">#EAEFFF</color>
+    <color name="table_row_10">#E2F5FC</color>
+
+    <color name="table_row_alt">#F3F5FC</color>
+    <color name="exam_note_bg">#FFF7E6</color>
+    <color name="exam_note_border">#F59E0B</color>
+    <color name="exam_note_text">#92400E</color>
+</resources>

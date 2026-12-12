@@ -1,0 +1,158 @@
+[
+    {
+        "letter":  "A",
+        "forwardValue":  1,
+        "reverseValue":  26,
+        "opposite":  "Z"
+    },
+    {
+        "letter":  "B",
+        "forwardValue":  2,
+        "reverseValue":  25,
+        "opposite":  "Y"
+    },
+    {
+        "letter":  "C",
+        "forwardValue":  3,
+        "reverseValue":  24,
+        "opposite":  "X"
+    },
+    {
+        "letter":  "D",
+        "forwardValue":  4,
+        "reverseValue":  23,
+        "opposite":  "W"
+    },
+    {
+        "letter":  "E",
+        "forwardValue":  5,
+        "reverseValue":  22,
+        "opposite":  "V"
+    },
+    {
+        "letter":  "F",
+        "forwardValue":  6,
+        "reverseValue":  21,
+        "opposite":  "U"
+    },
+    {
+        "letter":  "G",
+        "forwardValue":  7,
+        "reverseValue":  20,
+        "opposite":  "T"
+    },
+    {
+        "letter":  "H",
+        "forwardValue":  8,
+        "reverseValue":  19,
+        "opposite":  "S"
+    },
+    {
+        "letter":  "I",
+        "forwardValue":  9,
+        "reverseValue":  18,
+        "opposite":  "R"
+    },
+    {
+        "letter":  "J",
+        "forwardValue":  10,
+        "reverseValue":  17,
+        "opposite":  "Q"
+    },
+    {
+        "letter":  "K",
+        "forwardValue":  11,
+        "reverseValue":  16,
+        "opposite":  "P"
+    },
+    {
+        "letter":  "L",
+        "forwardValue":  12,
+        "reverseValue":  15,
+        "opposite":  "O"
+    },
+    {
+        "letter":  "M",
+        "forwardValue":  13,
+        "reverseValue":  14,
+        "opposite":  "N"
+    },
+    {
+        "letter":  "N",
+        "forwardValue":  14,
+        "reverseValue":  13,
+        "opposite":  "M"
+    },
+    {
+        "letter":  "O",
+        "forwardValue":  15,
+        "reverseValue":  12,
+        "opposite":  "L"
+    },
+    {
+        "letter":  "P",
+        "forwardValue":  16,
+        "reverseValue":  11,
+        "opposite":  "K"
+    },
+    {
+        "letter":  "Q",
+        "forwardValue":  17,
+        "reverseValue":  10,
+        "opposite":  "J"
+    },
+    {
+        "letter":  "R",
+        "forwardValue":  18,
+        "reverseValue":  9,
+        "opposite":  "I"
+    },
+    {
+        "letter":  "S",
+        "forwardValue":  19,
+        "reverseValue":  8,
+        "opposite":  "H"
+    },
+    {
+        "letter":  "T",
+        "forwardValue":  20,
+        "reverseValue":  7,
+        "opposite":  "G"
+    },
+    {
+        "letter":  "U",
+        "forwardValue":  21,
+        "reverseValue":  6,
+        "opposite":  "F"
+    },
+    {
+        "letter":  "V",
+        "forwardValue":  22,
+        "reverseValue":  5,
+        "opposite":  "E"
+    },
+    {
+        "letter":  "W",
+        "forwardValue":  23,
+        "reverseValue":  4,
+        "opposite":  "D"
+    },
+    {
+        "letter":  "X",
+        "forwardValue":  24,
+        "reverseValue":  3,
+        "opposite":  "C"
+    },
+    {
+        "letter":  "Y",
+        "forwardValue":  25,
+        "reverseValue":  2,
+        "opposite":  "B"
+    },
+    {
+        "letter":  "Z",
+        "forwardValue":  26,
+        "reverseValue":  1,
+        "opposite":  "A"
+    }
+]

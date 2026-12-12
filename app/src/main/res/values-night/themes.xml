@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.SSCCGLQuickPractice" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/navy_light</item>
+        <item name="colorOnPrimary">#17183A</item>
+        <item name="colorPrimaryContainer">@color/icon_background</item>
+        <item name="colorOnPrimaryContainer">@color/navy_dark</item>
+        <item name="colorSecondary">@color/amber</item>
+        <item name="colorOnSecondary">#08201D</item>
+        <item name="colorSecondaryContainer">@color/amber_light</item>
+        <item name="colorOnSecondaryContainer">@color/amber_dark</item>
+        <item name="colorTertiary">@color/wrong_red</item>
+        <item name="colorOnTertiary">#35141B</item>
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorSurfaceVariant">@color/icon_background</item>
+        <item name="colorOnSurface">#F4F4FA</item>
+        <item name="colorOnSurfaceVariant">@color/text_muted</item>
+        <item name="colorOutline">@color/divider</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/surface_card</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <style name="Theme.SSCCGLQuickPractice" parent="Base.Theme.SSCCGLQuickPractice" />
+
+</resources>

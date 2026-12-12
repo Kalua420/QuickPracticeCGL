@@ -1,0 +1,242 @@
+[
+    {
+        "base":  1,
+        "square":  1,
+        "cube":  1,
+        "trick":  ""
+    },
+    {
+        "base":  2,
+        "square":  4,
+        "cube":  8,
+        "trick":  ""
+    },
+    {
+        "base":  3,
+        "square":  9,
+        "cube":  27,
+        "trick":  ""
+    },
+    {
+        "base":  4,
+        "square":  16,
+        "cube":  64,
+        "trick":  ""
+    },
+    {
+        "base":  5,
+        "square":  25,
+        "cube":  125,
+        "trick":  "Ends in 5: n×(n+1), then append 25"
+    },
+    {
+        "base":  6,
+        "square":  36,
+        "cube":  216,
+        "trick":  ""
+    },
+    {
+        "base":  7,
+        "square":  49,
+        "cube":  343,
+        "trick":  ""
+    },
+    {
+        "base":  8,
+        "square":  64,
+        "cube":  512,
+        "trick":  ""
+    },
+    {
+        "base":  9,
+        "square":  81,
+        "cube":  729,
+        "trick":  ""
+    },
+    {
+        "base":  10,
+        "square":  100,
+        "cube":  1000,
+        "trick":  ""
+    },
+    {
+        "base":  11,
+        "square":  121,
+        "cube":  1331,
+        "trick":  ""
+    },
+    {
+        "base":  12,
+        "square":  144,
+        "cube":  1728,
+        "trick":  ""
+    },
+    {
+        "base":  13,
+        "square":  169,
+        "cube":  2197,
+        "trick":  ""
+    },
+    {
+        "base":  14,
+        "square":  196,
+        "cube":  2744,
+        "trick":  ""
+    },
+    {
+        "base":  15,
+        "square":  225,
+        "cube":  3375,
+        "trick":  "Ends in 5: n×(n+1), then append 25"
+    },
+    {
+        "base":  16,
+        "square":  256,
+        "cube":  4096,
+        "trick":  ""
+    },
+    {
+        "base":  17,
+        "square":  289,
+        "cube":  4913,
+        "trick":  ""
+    },
+    {
+        "base":  18,
+        "square":  324,
+        "cube":  5832,
+        "trick":  ""
+    },
+    {
+        "base":  19,
+        "square":  361,
+        "cube":  6859,
+        "trick":  ""
+    },
+    {
+        "base":  20,
+        "square":  400,
+        "cube":  8000,
+        "trick":  ""
+    },
+    {
+        "base":  21,
+        "square":  441,
+        "cube":  9261,
+        "trick":  ""
+    },
+    {
+        "base":  22,
+        "square":  484,
+        "cube":  10648,
+        "trick":  ""
+    },
+    {
+        "base":  23,
+        "square":  529,
+        "cube":  12167,
+        "trick":  ""
+    },
+    {
+        "base":  24,
+        "square":  576,
+        "cube":  13824,
+        "trick":  ""
+    },
+    {
+        "base":  25,
+        "square":  625,
+        "cube":  15625,
+        "trick":  "Ends in 5: n×(n+1), then append 25"
+    },
+    {
+        "base":  26,
+        "square":  676,
+        "cube":  17576,
+        "trick":  ""
+    },
+    {
+        "base":  27,
+        "square":  729,
+        "cube":  19683,
+        "trick":  ""
+    },
+    {
+        "base":  28,
+        "square":  784,
+        "cube":  21952,
+        "trick":  ""
+    },
+    {
+        "base":  29,
+        "square":  841,
+        "cube":  24389,
+        "trick":  ""
+    },
+    {
+        "base":  30,
+        "square":  900,
+        "cube":  27000,
+        "trick":  ""
+    },
+    {
+        "base":  31,
+        "square":  961,
+        "cube":  29791,
+        "trick":  ""
+    },
+    {
+        "base":  32,
+        "square":  1024,
+        "cube":  32768,
+        "trick":  ""
+    },
+    {
+        "base":  33,
+        "square":  1089,
+        "cube":  35937,
+        "trick":  ""
+    },
+    {
+        "base":  34,
+        "square":  1156,
+        "cube":  39304,
+        "trick":  ""
+    },
+    {
+        "base":  35,
+        "square":  1225,
+        "cube":  42875,
+        "trick":  "Ends in 5: n×(n+1), then append 25"
+    },
+    {
+        "base":  36,
+        "square":  1296,
+        "cube":  46656,
+        "trick":  ""
+    },
+    {
+        "base":  37,
+        "square":  1369,
+        "cube":  50653,
+        "trick":  ""
+    },
+    {
+        "base":  38,
+        "square":  1444,
+        "cube":  54872,
+        "trick":  ""
+    },
+    {
+        "base":  39,
+        "square":  1521,
+        "cube":  59319,
+        "trick":  ""
+    },
+    {
+        "base":  40,
+        "square":  1600,
+        "cube":  64000,
+        "trick":  "(50±n)² = 2500 ± 100n + n²"
+    }
+]

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="16dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/header_subject_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📐"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/header_subject_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"
+        android:text="Quantitative Aptitude"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/header_subject_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_score_pill"
+        android:paddingHorizontal="9dp"
+        android:paddingVertical="3dp"
+        android:text="4 topics"
+        android:textColor="@color/navy_dark"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+</LinearLayout>
